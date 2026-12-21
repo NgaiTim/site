@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tim Ngai</title>
+  <meta name="description" content="Tim Ngai: Applied Mathematics and Statistics student at Stony Brook University, pursuing an actuarial career in property & casualty insurance.">
+  <link rel="stylesheet" href="style.css">
+  <meta name="theme-color" content="#0e1110">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230e1110'/><text x='16' y='22' font-family='Consolas,monospace' font-size='15' font-weight='bold' fill='%233ddc84' text-anchor='middle'>&gt;_</text></svg>">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="name" href="#">Tim Ngai</a>
+    <ul>
+      <li><a href="#exams">Exams</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li class="hide-sm"><a href="#education">Education</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <header class="hero">
+    <h1>Tim Ngai</h1>
+    <p class="lede">
+      Applied Mathematics &amp; Statistics student at Stony Brook University, working toward an
+      <strong>actuarial career in property &amp; casualty insurance</strong>. Exams P and FM passed,
+      MAS-1 in April. 
+    </p>
+    <div class="links">
+      <a href="mailto:tim.ngai@stonybrook.edu">tim.ngai@stonybrook.edu</a>
+      <a href="https://github.com/NgaiTim">GitHub</a>
+      <a href="https://linkedin.com/in/timngai">LinkedIn</a>
+      <a href="TimNResume.pdf">Resume (PDF)</a>
+      <span class="meta">Syosset, NY</span>
+    </div>
+  </header>
+
+  <!-- Actuarial exams -->
+  <section id="exams">
+    <h2>Actuarial Exams</h2>
+    <ul class="exams">
+      <li>
+        <span class="dot"></span>
+        <span><b>Exam P</b>: Probability <span class="tag accent">Passed</span>
+          <span class="desc">Distributions, expectation, joint and conditional probability</span></span>
+        <span class="meta">March 2026</span>
+      </li>
+      <li>
+        <span class="dot"></span>
+        <span><b>Exam FM</b>: Financial Mathematics <span class="tag accent">Passed</span>
+          <span class="desc">Interest theory, annuities, loans, bonds, duration, convexity and immunization.</span></span>
+        <span class="meta">August 2026</span>
+      </li>
+      <li>
+        <span class="dot open"></span>
+        <span><b>Exam MAS-1</b>: Modern Actuarial Statistics I <span class="tag">Sitting</span>
+          <span class="desc">CAS exam on probability models, stochastic processes, survival analysis and extended linear models.</span></span>
+        <span class="meta">April 2027</span>
+      </li>
+    </ul>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience">
+    <h2>Experience</h2>
+
+    <div class="item">
+      <div class="item-head">
+        <h3>Core Specialty Insurance Holdings</h3>
+        <span class="meta">May – Aug 2027</span>
+      </div>
+      <p class="sub">Property &amp; Casualty Actuarial Intern <span class="tag accent">Incoming</span> · Long Beach, NY</p>
+      <ul>
+        <li>Summer intern on a P&amp;C actuarial team, supporting both pricing and reserving analysis.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <div class="item-head">
+        <h3>Stony Brook University</h3>
+        <span class="meta">Sep 2026 – Present</span>
+      </div>
+      <p class="sub">IT Technician Intern · Stony Brook, NY</p>
+      <ul>
+        <li>Resolve student and staff technology requests, diagnosing hardware, software and network connectivity issues.</li>
+        <li>Image and configure computers, and document issues and their resolutions.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <div class="item-head">
+        <h3>Private Tutor</h3>
+        <span class="meta">Jun – Aug 2025</span>
+      </div>
+      <p class="sub">SAT Tutor · Syosset, NY</p>
+      <ul>
+        <li>Built personalized SAT Math and Reading plans that helped students raise their scores by more than 100 points.</li>
+        <li>Taught one-on-one, focusing on problem-solving strategy, pacing and targeted skill work.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <div class="item-head">
+        <h3>Mid-Island Day Camp</h3>
+        <span class="meta">Jun – Aug 2024</span>
+      </div>
+      <p class="sub">STEM Specialist · Wheatley Heights, NY</p>
+      <ul>
+        <li>Taught children aged 6–13 robotics and drone programming with block-based code, guiding them to fly drones on precise paths through obstacle courses.</li>
+        <li>Maintained and troubleshot tablets, robots and drones, and adapted lessons to different ages and learning styles.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <article class="project">
+      <div class="item-head">
+        <h3>P&amp;C Loss Reserving: Chain Ladder</h3>
+        <span class="meta">Python</span>
+      </div>
+      <p class="sub">Paid-loss reserving on real insurer data, with a backtest against what actually happened.</p>
+      <p>
+        Using the CAS Loss Reserving Database (commercial auto, accident years 1998–2007), the model
+        picks the largest insurer with a complete 10×10 development history and builds the paid loss
+        triangle as it would have looked at the end of 2007. From there it estimates ultimate losses
+        and reserves the way a reserving actuary would, then grades itself against the later
+        development the database records.
+      </p>
+      <ul>
+        <li>Computes age-to-age link ratios and compares averaging methods for selecting development factors.</li>
+        <li>Projects ultimate losses and required reserves by accident year, with a configurable tail factor beyond lag 10.</li>
+        <li>Backtests the projection against actual later development to measure how far each selection was off.</li>
+        <li>Writes link ratios, factor averages, results and the backtest to CSV for review in Excel.</li>
+      </ul>
+      <p class="stack">Python · CAS Loss Reserving Database</p>
+      <div class="links">
+        <a href="https://github.com/NgaiTim/loss-reserving-chain-ladder">Code on GitHub →</a>
+      </div>
+    </article>
+
+    <article class="project">
+      <figure>
+        <a href="https://ngaitim.github.io/sbucampus/"><img src="assets/seawolf-sim.png" alt="Pixel-art view of the Academic Mall at Stony Brook, with Melville Library behind, students walking, and a minimap in the corner" width="1440" height="810" loading="lazy"></a>
+        <figcaption>The Academic Mall in Seawolf Sim, with Melville Library behind.</figcaption>
+      </figure>
+      <div class="item-head">
+        <h3>Seawolf Sim: SBU Campus in Pixel Art</h3>
+        <span class="meta">JavaScript</span>
+      </div>
+      <p class="sub">A walkable, pixel-art Stony Brook campus that runs in the browser, built from real map and elevation data.</p>
+      <p>
+        Every building, path and tree sits where it does in real life. I wrote a data pipeline that
+        combines OpenStreetMap footprints and paths with USGS LiDAR, elevation and aerial imagery,
+        then draws the whole campus procedurally: trees, vehicles, props and signs are all drawn in
+        code, with no image assets.
+      </p>
+      <div class="stats">
+        <div><b>~39,000</b>trees placed from LiDAR</div>
+        <div><b>25</b>landmarks to collect</div>
+        <div><b>4 seasons</b>plus time of day</div>
+      </div>
+      <ul>
+        <li><strong>Real geography:</strong> building heights from 2014 Long Island LiDAR, roof colors from NAIP imagery, and hill shading and slope-based walking speed from USGS 3DEP elevation.</li>
+        <li><strong>Getting around:</strong> walk, run, ride a bike, catch the campus bus at real stops, or fly. Click or tap to pathfind anywhere, so it works on phones too.</li>
+        <li><strong>Things to do:</strong> a landmark passport, a "class dash" to reach buildings on time, a full map with directions, and character customization.</li>
+        <li><strong>Roth Regatta:</strong> in spring, cardboard boats race the length of Roth Pond in two-minute heats with crowds on the banks.</li>
+        <li><strong>Hand-matched buildings:</strong> dining halls and residence halls such as East Side Dining, Roth Cafe and Tabler Quad, modeled from my own photos and renderings.</li>
+      </ul>
+      <p class="stack">Vanilla JavaScript modules · Canvas · Node build tools · OpenStreetMap · USGS LiDAR, 3DEP &amp; NAIP</p>
+      <div class="links">
+        <a href="https://ngaitim.github.io/sbucampus/">Play it →</a>
+        <a href="https://github.com/NgaiTim/sbucampus">Code on GitHub</a>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="item-head">
+        <h3>SBU Course Finder</h3>
+        <span class="meta">JavaScript</span>
+      </div>
+      <p class="sub">Grade distributions for Stony Brook undergraduate courses, section by section.</p>
+      <p>
+        A search tool for picking classes: filter by gen-ed requirement (SBC), average GPA, department,
+        level and professor, then open a course to compare how each professor grades. Built from the
+        university's official grade data and course bulletin.
+      </p>
+      <div class="stats">
+        <div><b>8,851</b>sections with grades</div>
+        <div><b>1,963</b>courses graded</div>
+        <div><b>~1,350</b>more listed</div>
+      </div>
+      <ul>
+        <li>Filter by SBC, GPA range, department, level, credits, term and class size; sort by GPA, share of A's or enrollment.</li>
+        <li>Per-course and per-section grade charts, colored from A (green) to F (red), with professor comparisons.</li>
+        <li>GPA is weighted by student, using the university's grade-point scale; non-letter grades (W, P, S/U…) are excluded.</li>
+        <li>A PowerShell build script turns raw CSV exports into the site's data and rejects duplicate sections or grade counts that don't add up.</li>
+      </ul>
+      <p class="stack">JavaScript · HTML/CSS · PowerShell · data cleaning</p>
+      <div class="links">
+        <a href="https://github.com/NgaiTim/sbu-courses">Code on GitHub →</a>
+      </div>
+    </article>
+  </section>
+
+  <!-- Case competition -->
+  <section id="competitions">
+    <h2>Case Competitions</h2>
+    <div class="item">
+      <div class="item-head">
+        <h3>Risk Management &amp; Insurance Case Challenge</h3>
+        <span class="meta">Oct 2026</span>
+      </div>
+      <p class="sub">2nd Place, Team Competition · Stony Brook, NY</p>
+      <ul>
+        <li>Presented a board-level recommendation on ransomware response, financial risk and cyber insurance coverage for a simulated $1.8B energy logistics company.</li>
+        <li>Modeled ransom-payment break-even scenarios, finding a 24-hour recovery threshold for a $7.2M ransom demand.</li>
+        <li>Allocated a $4M cybersecurity budget across eight risk controls.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education">
+    <h2>Education</h2>
+    <div class="item">
+      <div class="item-head">
+        <h3>Stony Brook University</h3>
+        <span class="meta">2025 – Present</span>
+      </div>
+      <p class="sub">BS Applied Mathematics &amp; Statistics · Minors in Finance and Data Science · GPA 3.78</p>
+    </div>
+    <dl class="cols">
+      <dt>Coursework</dt>
+      <dd>Probability Theory, Financial Mathematics, Data Structures, Data Analysis, Database Design</dd>
+      <dt>Languages</dt>
+      <dd>Python, Java, SQL, JavaScript</dd>
+      <dt>Concepts</dt>
+      <dd>Probability theory, statistical analysis, loss reserving, data structures</dd>
+      <dt>Tools</dt>
+      <dd>Microsoft Excel, Microsoft Office, Git</dd>
+    </dl>
+  </section>
+
+  <!-- Honors -->
+  <section id="honors">
+    <h2>Honors &amp; Awards</h2>
+    <ul class="plain">
+      <li>Stony Brook University Presidential Scholarship</li>
+      <li>Stony Brook University Dean's List, every semester</li>
+      <li>Gold Presidential Volunteer Service Award (250+ volunteer hours)</li>
+      <li>National Merit Commended Scholar</li>
+      <li>AP Scholar with Distinction</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    Tim Ngai · <a href="mailto:tim.ngai@stonybrook.edu">tim.ngai@stonybrook.edu</a> · <a href="https://github.com/NgaiTim">GitHub</a> · <a href="https://linkedin.com/in/timngai">LinkedIn</a>
+  </div>
+</footer>
+
+<script>
+  // Always open at the top on load or refresh, even if the URL has a #section.
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+  window.addEventListener('load', () => window.scrollTo({ top: 0, behavior: 'instant' }));
+</script>
+
+</body>
+</html>
